@@ -4,11 +4,11 @@
 
 The book is about delivering information so it doesn't need to be asked twice. Numbers below match [`../ru/rules.md`](../ru/rules.md) (full rules are still in Russian for now).
 
-> Rule numbers are canonical — they appear in `rules.md` in the order they were discovered. The grouping here is by meaning, so numbers within each section won't run consecutively (e.g. "1, 3, 8, 15"). Related rules sit together instead of being scattered across a flat list of 18.
+> Rule numbers are canonical — they appear in `rules.md` in the order they were discovered. The grouping here is by meaning, so numbers within each section won't run consecutively (e.g. "1, 3, 8, 15"). Related rules sit together instead of being scattered across a flat list of 19.
 
 ---
 
-## 18 rules
+## 19 rules
 
 ### What goes in one message
 
@@ -42,6 +42,7 @@ The book is about delivering information so it doesn't need to be asked twice. N
 - **11. Format is a contract over time.** Don't change the format silently — the receiver has a pipeline built on it. *(Case: [a sudden switch from CSV to TXT](../ru/examples/format_stability.md) broke someone else's scripts.)*
 - **12. Words → structure when unambiguity matters.** Fields, enums, schemas — not "add some info about the source."
 - **18. A contract changes explicitly when circumstances change.** Don't cling to a stale contract, but don't retreat from it silently either. External changes (regulation, API, market) count.
+- **19. One model, different views.** Store information for maintenance; deliver it for decision-making. Different views come from a consistent model, not independently maintained copies of facts.
 
 ---
 
