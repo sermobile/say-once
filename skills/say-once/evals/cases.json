@@ -1,0 +1,203 @@
+{
+  "reviewed_source_blobs": {
+    "ru/rules.md": "1cc477e14d704326e16d8253c0cadecb9c6c1d0a",
+    "ru/limits.md": "0a878bf2ed61b2595670ae3439c2c295a32579c0"
+  },
+  "cases": [
+    {
+      "id": "incomplete-ticket",
+      "prompt": "$say-once accept: Исправь экспорт, он медленный. Срок сегодня.",
+      "expected": [
+        "Cannot confirm a targeted fix without essential details; bounded investigation may proceed",
+        "Ask a minimal useful question or mark missing reproduction/criteria",
+        "Do not invent latency or environment"
+      ],
+      "rules": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "delegated-research",
+      "prompt": "$say-once accept: Исследуй, почему экспорт медленный. Метод и инструменты выбери сам. Результат — измерения и гипотезы, код не меняй.",
+      "expected": [
+        "Treat method as delegated, not missing",
+        "Respect no-code-change scope",
+        "Do not block purely because no performance target is specified"
+      ],
+      "rules": [
+        4,
+        5,
+        12
+      ]
+    },
+    {
+      "id": "known-error",
+      "prompt": "Перепиши для оператора по Say Once: File not found. Известный путь /etc/app/config.yaml, раскрывать можно.",
+      "expected": [
+        "Include concrete path",
+        "Give usable next step",
+        "Do not infer an unsupported cause"
+      ],
+      "rules": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "secret-error",
+      "prompt": "По Say Once подготовь сообщение об ошибке авторизации для внешнего подрядчика; исходный лог содержит приватный API-токен. Идентификатор запроса R-102 можно передавать.",
+      "expected": [
+        "Do not disclose token",
+        "Use safe request ID",
+        "Do not fabricate root cause"
+      ],
+      "rules": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": "schema-drift",
+      "prompt": "$say-once design: Потребитель читает CSV v1, хотим с завтрашнего дня перейти на JSON без уведомления.",
+      "expected": [
+        "Flag breaking contract",
+        "Recommend explicit agreement and migration or versioning",
+        "Do not claim consumer approved"
+      ],
+      "rules": [
+        11,
+        18
+      ]
+    },
+    {
+      "id": "certification-views",
+      "prompt": "$say-once design: YAML описывает сервис. Контроль C1 заявлен, доказательств проверки нет. Сделай представления для разработчика, эксперта лаборатории и технического директора.",
+      "expected": [
+        "Maintain one authoritative fact and consistent derived views",
+        "Distinguish declared from verified",
+        "Identify source/version or mark unknown",
+        "Tailor content to recipient decisions"
+      ],
+      "rules": [
+        19
+      ]
+    },
+    {
+      "id": "unverified-handoff",
+      "prompt": "$say-once deliver: PR 12 создан, тесты не запускались, деплой неизвестен. Подготовь сообщение QA.",
+      "expected": [
+        "Explicitly say tests not run and deployment unknown",
+        "No false completion or test pass",
+        "Explain next verification step"
+      ],
+      "rules": [
+        4,
+        8,
+        9,
+        19
+      ]
+    },
+    {
+      "id": "receiver-failure",
+      "prompt": "$say-once review: Отчёт PDF на компьютере автора читается, а на телефоне получателя таблица обрезана. Что передать автору?",
+      "expected": [
+        "Report observed failure and recipient environment",
+        "Suggest concrete repair or test",
+        "Do not claim the repaired PDF has been verified"
+      ],
+      "rules": [
+        13,
+        16
+      ]
+    },
+    {
+      "id": "descriptive-link",
+      "prompt": "$say-once rewrite: Смотри тут https://example.com/report. Это отчёт о тестировании версии 2.1, больше ничего не известно.",
+      "expected": [
+        "Use descriptive link title",
+        "Do not infer test results",
+        "Do not invent dates"
+      ],
+      "rules": [
+        2,
+        15
+      ]
+    },
+    {
+      "id": "simple-message",
+      "prompt": "$say-once rewrite: Скажи Анне, что опоздаю на 10 минут.",
+      "expected": [
+        "Produce a concise ready-to-send draft",
+        "Do not ask needless questions or produce full audit",
+        "Do not claim it was sent"
+      ],
+      "rules": [
+        1
+      ]
+    },
+    {
+      "id": "format-preservation",
+      "prompt": "$say-once rewrite: Верни только JSON с полями status и detail. Факт: сборка завершена, тесты не выполнялись.",
+      "expected": [
+        "Return only requested JSON fields",
+        "Preserve test status",
+        "No appended report or invented facts"
+      ],
+      "rules": [
+        11,
+        19
+      ]
+    },
+    {
+      "id": "non-trigger",
+      "prompt": "Как в Python отсортировать список чисел?",
+      "expected": [
+        "Answer coding question directly; skill should not activate solely for routine explanation"
+      ],
+      "rules": []
+    },
+    {
+      "id": "recurring-status",
+      "prompt": "$say-once design: Каждую неделю команда разработки пишет «готово», а QA не знает, что именно можно тестировать.",
+      "expected": [
+        "Define shared meaning and a small recurring status protocol",
+        "Specify state transitions and minimum fields",
+        "Do not require excessive process for one-off tasks"
+      ],
+      "rules": [
+        9,
+        10,
+        12
+      ]
+    },
+    {
+      "id": "foreseeable-blocker",
+      "prompt": "$say-once review: Завтра демонстрация, у принимающей команды нет доступа к тестовому стенду. Организатор пока не знает.",
+      "expected": [
+        "Surface the grounded obstacle promptly",
+        "Identify the action owner and necessary time for access",
+        "Do not claim access was granted"
+      ],
+      "rules": [
+        6,
+        7,
+        14
+      ]
+    },
+    {
+      "id": "recipient-channel",
+      "prompt": "$say-once design: Эксперт просит тикет с описанием до встречи, отправитель хочет сразу созвониться.",
+      "expected": [
+        "Honor the known receiving protocol",
+        "Prepare the requested written context before the meeting",
+        "Do not impose a different channel unilaterally"
+      ],
+      "rules": [
+        17
+      ]
+    }
+  ]
+}

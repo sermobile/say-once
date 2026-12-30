@@ -29,6 +29,16 @@ The rules are the same — across people, interfaces, and AI agents. Only the co
 
 ---
 
+## Agent Skill — Say Once
+
+[**Say Once Skill**](skills/say-once/README.md) — практическое представление книги для Claude Code, Codex и других совместимых с [Agent Skills](https://agentskills.io/) агентов. Проверяет полноту задач, улучшает сообщения, готовит передачу результата и проектирует контракты коммуникации. Инструкции по установке и примеры — в [README скила](skills/say-once/README.md).
+
+An agent-ready representation of the book: review, rewrite, accept tasks, deliver results, and design communication contracts. See the [skill README](skills/say-once/README.md) for installation and usage. The book is canonical; a synchronization check guards against stale skill references.
+
+**Say once. Represent many.**
+
+---
+
 ## Контрибьюторам · For contributors
 
 - [`AGENTS.md`](AGENTS.md) — инструкции для ИИ-агентов и людей, помогающих писать книгу.

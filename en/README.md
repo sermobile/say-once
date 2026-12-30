@@ -62,6 +62,10 @@ The book is layered. English translation is in progress — the cheatsheet and p
 | `references.md` | ⏳ not translated yet |
 | `thoughts.md` | ⏳ not translated yet |
 
+## Agent Skill
+
+[Say Once Skill](../skills/say-once/README.md) applies the book to task reviews, rewrites, acceptance checks, handoffs, and communication contracts in Claude Code, Codex, and other compatible agents. The book remains the canonical source; the skill is maintained alongside it.
+
 ## For contributors
 
 - [`../AGENTS.md`](../AGENTS.md) — rules and templates (currently in Russian)
