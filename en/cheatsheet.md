@@ -1,10 +1,10 @@
 # Cheatsheet
 
-> This file is for you if you have 2 minutes — and want to see everything on one page.
+> A quick overview of the rules and their limits.
 
 The book is about delivering information so it doesn't need to be asked twice. Numbers below match [`../ru/rules.md`](../ru/rules.md) (full rules are still in Russian for now).
 
-> Rule numbers are canonical — they appear in `rules.md` in the order they were discovered. The grouping here is by meaning, so numbers within each section won't run consecutively (e.g. "1, 3, 8, 15"). Related rules sit together instead of being scattered across a flat list of 19.
+> The numbers match the [full list of rules (in Russian)](../ru/rules.md). The rules are grouped by topic here, so the numbers are not consecutive.
 
 ---
 
@@ -37,7 +37,7 @@ The book is about delivering information so it doesn't need to be asked twice. N
 
 ### Communication systems (the rules of the game)
 
-- **9. Shared vocabulary at the boundary of responsibilities.** The same word must not mean different things in neighboring teams. *(For example, "done": to the developer — deployed; to QA — passed the checks; to product — in users' hands.)*
+- **9. Shared vocabulary across teams.** Agree on what shared terms mean. For example, "done" might mean that the code is written, the checks have passed, or the release is available to users.
 - **10. Protocol instead of conversation.** For recurring interactions — fixed states and transitions (like "target identified → engage → shot").
 - **11. Format is a contract over time.** Don't change the format silently — the receiver has a pipeline built on it. *(Case: [a sudden switch from CSV to TXT](../ru/examples/format_stability.md) broke someone else's scripts.)*
 - **12. Words → structure when unambiguity matters.** Fields, enums, schemas — not "add some info about the source."

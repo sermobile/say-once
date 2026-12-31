@@ -4,7 +4,7 @@
 
 People have always conveyed information imprecisely — and always paid for it with re-asking, redoing, lost time. We've grown used to it and call it normal.
 
-Today, tasks are increasingly performed by AI agents. They don't ask again — they just do. The cost of an imprecise formulation has sharply increased.
+AI agents increasingly carry out tasks. An agent may ask for clarification, but it may also act on an incorrect assumption. That makes clear instructions especially useful.
 
 This book is about the skill of delivering information so the receiver can act immediately and correctly. It doesn't matter who they are: a colleague, a user of an interface, or an agent.
 
@@ -33,19 +33,20 @@ The rules don't change. What changes is the **cost of breaking them**:
 
 - **Human ↔ human:** asking again, redoing, lost time. Familiar, tolerable.
 - **Human ↔ UI:** the user doesn't get it, doesn't find it, leaves. Tolerable until a competitor.
-- **Human ↔ agent:** the agent won't ask again. It will do the wrong thing, and you'll learn about it from the result.
+- **Human ↔ agent:** an agent may ask, stop, or proceed with an incorrect interpretation.
 
 In the agent world, these rules stop being good manners — without them, the agent simply won't deliver what you need.
 
 ## Where to start
 
-The book is layered. English translation is in progress — the cheatsheet and preface are ready; the full rules are still in Russian for now.
+The English translation is in progress. The cheatsheet and preface are available in English; the reader edition, satirical edition and full rules are currently in Russian.
 
 | You have | Go here |
 |---|---|
-| 2 minutes | [`cheatsheet.md`](cheatsheet.md) — all rules and limits on one page |
+| Quick overview | [Cheatsheet](cheatsheet.md) — rules and limits |
 | 5 minutes | [`preface.md`](preface.md) — a slightly longer introduction |
-| Full text | [`../ru/rules.md`](../ru/rules.md), [`../ru/limits.md`](../ru/limits.md), [`../ru/map.md`](../ru/map.md) — currently Russian only |
+| Read the book (Russian) | [Reader edition](../ru/README.md), [satirical edition](../ru/satire.md) |
+| Reference (Russian) | [Full rules](../ru/rules.md), [limits](../ru/limits.md), [rule map](../ru/map.md) |
 | Live cases | [`../ru/examples/`](../ru/examples/) — currently Russian only |
 
 ## Translation status
