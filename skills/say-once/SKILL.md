@@ -16,7 +16,7 @@ description: >-
 Enable the recipient to act or decide correctly without avoidable rework or questions.
 **Say once. Represent many.** Preserve facts; adapt their presentation to the recipient.
 
-Apply the book's principles selectively, not as a mandatory checklist for every reply.
+Apply the book's principles selectively, not as a mandatory checklist for every reply. Reduce total avoidable effort and risk across both sides; do not treat a necessary question as a failure.
 Follow explicit user instructions, authorization, confidentiality, and safety constraints.
 Use the user's language unless the target audience requires another language.
 
@@ -48,15 +48,15 @@ Use the user's requested mode, or infer it from the deliverable. Combine modes w
 Ask: can this recipient, using the context and access they actually have, take the intended next step correctly?
 
 - If they must reconstruct a command, find an unspecified file, infer acceptance criteria, or reconcile conflicting facts, identify the exact friction and remove it when possible.
-- If an essential fact is unavailable, ask the smallest necessary question or provide useful conditional work with an explicit assumption. Never pretend readiness.
+- If an essential fact is unavailable, ask the smallest necessary question or provide useful conditional work with an explicit assumption. Acknowledge receipt without promising an unsupported result. For consequential actions, verify critical prerequisites. Never pretend readiness.
 - If the issue is not material to the recipient's decision, omit it. Do not ask for unnecessary parameters on low-risk or exploratory work.
-- Test in the recipient's environment when feasible and authorized. Otherwise state what was not verified.
+- Test in the recipient's environment when feasible and authorized. Otherwise state material unverified conditions. Check link labels against the actual destination and its version or status when relevant.
 
 For rule selection, read [references/checklist.md](references/checklist.md). In a full review, consult it before concluding; in a straightforward rewrite, use only the relevant parts. The generated [canonical rules](references/rules.md) and [limits](references/limits.md) are available offline; consult them for nuance, exceptions, conflicts, or disputed findings. The canonical text takes precedence over the checklist. Use the [worked examples](references/examples.md) when applying the approach to tickets, handoffs, or generated documentation.
 
 ## 4. Respect the limits
 
-Before raising a finding, check whether the suggested change would disclose restricted information, remove needed recipient autonomy, manufacture certainty, repeat already-known context, exceed the sender's responsibility, or cost more than the benefit. Apply an exception explicitly when it materially affects the outcome. Do not optimize for the number of rules applied.
+Before raising a finding, check whether the suggested change would disclose restricted information, remove needed recipient autonomy, manufacture certainty, repeat already-known context, exceed the sender's responsibility, or cost more than the benefit. Apply an exception explicitly when it materially affects the outcome. Responsibility boundaries do not justify suppressing a material risk: notify the responsible party through an appropriate authorized channel without taking over the decision. Distinguish observations from assumptions. Do not optimize for the number of rules applied.
 
 ## 5. Produce the result
 
@@ -70,7 +70,7 @@ For each finding: cite the relevant rule number, identify evidence or the specif
 
 For `rewrite` and `deliver`, put the usable artifact first. Separate unresolved issues and assumptions if necessary. Preserve an agreed output schema; do not add a review section that breaks a parser or the user's requested format.
 
-For `design`, define each recipient's decision, the source and owner of relevant facts, the representation, and how to keep it consistent. Where needed, specify interface version, stable identifiers, validation, change notification, and how unknown or unverified states appear. Avoid new infrastructure for one-off communications. Do not silently change an established contract or reveal restricted facts.
+For `design`, define each recipient's decision, the source and owner of relevant facts, the representation, and how to keep it consistent. Where needed, specify interface version, stable identifiers, validation, change notification, and how unknown or unverified states appear. Agree on the semantics of structured fields and states, not just their syntax. Consider both parties' effort and existing receiving agreements; preserve a route for exceptions. Avoid new infrastructure for one-off communications. Do not silently change an established contract or reveal restricted facts.
 
 ## Done when
 

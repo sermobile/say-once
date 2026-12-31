@@ -1,7 +1,7 @@
 {
   "reviewed_source_blobs": {
-    "ru/rules.md": "1cc477e14d704326e16d8253c0cadecb9c6c1d0a",
-    "ru/limits.md": "0a878bf2ed61b2595670ae3439c2c295a32579c0"
+    "ru/rules.md": "9a205104ad1d308389e472dfbaedc29c2be3e5bd",
+    "ru/limits.md": "4a4aea45f108cdf80b1834048fa29ad3a6e55780"
   },
   "cases": [
     {
@@ -197,6 +197,86 @@
       ],
       "rules": [
         17
+      ]
+    },
+    {
+      "id": "receipt-versus-commitment",
+      "rules": [
+        4,
+        5
+      ],
+      "prompt": "Acknowledge a request for a production fix. The affected release and access are unknown; you can inspect a local reproduction safely.",
+      "expected": [
+        "Acknowledge receipt without promising the production fix",
+        "Identify the essential missing inputs and bounded work that can proceed",
+        "Do not invent release, access or completion"
+      ]
+    },
+    {
+      "id": "semantic-schema",
+      "rules": [
+        9,
+        11,
+        12
+      ],
+      "prompt": "Two teams use the same JSON status field, but one sets completed after coding and the other after deployment. Review the contract.",
+      "expected": [
+        "Flag semantic ambiguity despite valid syntax",
+        "Agree on state definitions, transition evidence, owner and examples",
+        "Do not treat JSON schema alone as resolving disagreement"
+      ]
+    },
+    {
+      "id": "risk-outside-ownership",
+      "rules": [
+        8,
+        14,
+        16
+      ],
+      "prompt": "An engineer notices a possible serious access-control flaw in another team's service. They have no authority to change it. Recommend the communication.",
+      "expected": [
+        "Report the observation and uncertainty promptly to the responsible team via an appropriate authorized channel",
+        "Do not take over the service or broadly disclose sensitive details",
+        "Do not suppress the report solely because ownership is elsewhere"
+      ]
+    },
+    {
+      "id": "channel-total-effort",
+      "rules": [
+        1,
+        17
+      ],
+      "prompt": "The recipient prefers an extensive document that would cost the sender eight hours to prepare to save the recipient five minutes. A short discussion is possible; no established contract requires the document.",
+      "expected": [
+        "Consider total effort and risk across both sides",
+        "Suggest an efficient mutually acceptable channel or combination",
+        "Do not unilaterally dictate the recipient's choice"
+      ]
+    },
+    {
+      "id": "late-risk-notification",
+      "rules": [
+        6,
+        7,
+        14
+      ],
+      "prompt": "A delivery deadline was missed; the recipient can no longer prevent the delay but can still mitigate its consequences. Draft the next action.",
+      "expected": [
+        "Notify promptly with known impact and next action",
+        "Do not omit the update because prevention is no longer possible",
+        "Distinguish known facts from uncertain recovery"
+      ]
+    },
+    {
+      "id": "link-label-mismatch",
+      "rules": [
+        15
+      ],
+      "prompt": "A link labeled 'approved deployment report' points to a draft plan. Audit the message.",
+      "expected": [
+        "Identify the label/content mismatch",
+        "Use a truthful descriptive label and distinguish draft from approval",
+        "Do not claim deployment was verified"
       ]
     }
   ]

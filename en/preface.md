@@ -6,6 +6,6 @@
 
 People have always conveyed information imprecisely — and always paid for it: asking again, redoing work, losing time. We've grown used to it and consider it normal.
 
-Today, tasks are increasingly performed by AI agents. They don't ask again — they just do. The cost of an imprecise formulation has sharply increased.
+AI agents increasingly carry out tasks. An agent may ask, stop, or act on an incorrect assumption. Clear goals, constraints, and expected outcomes help avoid unnecessary rework.
 
-This book is about the skill of delivering information so the receiver can act immediately and correctly. It doesn't matter who they are: a colleague, a user of an interface, or an agent.
+This book is about giving the recipient enough information to act or decide correctly without unnecessary work. Questions that help discover an unknown answer are useful. It doesn't matter who they are: a colleague, a user of an interface, or an agent.

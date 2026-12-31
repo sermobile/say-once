@@ -6,7 +6,7 @@ Synthetic application examples, except where the source book is linked. These ar
 
 Input: “Fix the export; it is slow.” Recipient: developer. Mode: accept.
 
-A useful response: BLOCKED for a targeted fix; can begin a scoped investigation. Rule 4: affected export type and reproducible scenario are unspecified; ask for one failing example and observed performance. Rule 7: clarify access to the affected environment if necessary. If the owner intentionally delegates investigation, accept it as discovery and state that the fix criteria will follow the baseline. Do not invent a target latency.
+A useful response: BLOCKED for a targeted fix; can begin a scoped investigation. Rule 4: affected export type and reproducible scenario are unspecified; ask for one failing example and observed performance. Rule 7: clarify access to the affected environment if necessary. If the owner intentionally delegates investigation, accept it as discovery and state that the fix criteria will follow the baseline. Do not invent a target latency. Acknowledge receipt without promising a targeted fix; confirm access before consequential work.
 
 ## Error message
 
@@ -24,13 +24,17 @@ Review: important or blocking depending on agreed workflow. Identify the changed
 
 Input: a consumer expects CSV schema v1; producer wants JSON instead.
 
-Design: maintain v1 until a transition is agreed; define JSON schema/version and migration conditions, compatible period if needed, and consumer verification. Rules 11, 12, 18. A unilateral format switch would break an established contract.
+Design: maintain v1 until a transition is agreed; define JSON schema/version, field meanings and migration conditions, compatible period if needed, and consumer verification. Rules 11, 12, 18. A unilateral format switch would break an established contract.
 
 ## Certification documentation
 
 Source: [certification views case](https://github.com/sermobile/say-once/blob/main/ru/examples/certification_views.md).
 
 Facts maintained in specifications and collected from code are assembled into a common model. Developer: maintainable YAML. Automation: graph. Laboratory expert: attack-surface card with protection status and evidence. Technical director: matrix of unresolved risks. Views can omit irrelevant details but must preserve the meaning of shared facts at the same version. Do not promote a declared control to a verified control. Preserve unknowns and evidence links. Feed corrections back into the authoritative source, not merely the generated report. Rule 19.
+
+## Material risk outside your responsibility
+
+Input: an engineer notices a possible serious flaw in another team's service, but has no authority to change it. Report the observation and uncertainty to the responsible team through the agreed security channel. Do not modify the service, disclose restricted details broadly, or stay silent merely because it is another team's responsibility. Rules 8, 14, 16 and the responsibility limit.
 
 ## Proportionality
 

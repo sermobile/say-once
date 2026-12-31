@@ -6,7 +6,7 @@ People have always conveyed information imprecisely — and always paid for it w
 
 AI agents increasingly carry out tasks. An agent may ask for clarification, but it may also act on an incorrect assumption. That makes clear instructions especially useful.
 
-This book is about the skill of delivering information so the receiver can act immediately and correctly. It doesn't matter who they are: a colleague, a user of an interface, or an agent.
+This book is about giving people enough information to act or decide correctly without unnecessary work. Consider both sides' effort and the cost of mistakes. It doesn't matter who they are: a colleague, a user of an interface, or an agent.
 
 ## Where this applies
 
@@ -29,13 +29,13 @@ The rules are the same. The contexts are three:
                                                     context windows
 ```
 
-The rules don't change. What changes is the **cost of breaking them**:
+The same principles can help in all three contexts, but their application and the consequences of mistakes vary:
 
-- **Human ↔ human:** asking again, redoing, lost time. Familiar, tolerable.
-- **Human ↔ UI:** the user doesn't get it, doesn't find it, leaves. Tolerable until a competitor.
+- **Human ↔ human:** avoidable questions, rework and delays; in consequential situations, harm.
+- **Human ↔ UI:** the user cannot find or use information; mistakes or abandonment may follow.
 - **Human ↔ agent:** an agent may ask, stop, or proceed with an incorrect interpretation.
 
-In the agent world, these rules stop being good manners — without them, the agent simply won't deliver what you need.
+Clear communication reduces the risk of avoidable rework. Results also depend on the agent's abilities, tools, data, and verification.
 
 ## Where to start
 
@@ -56,6 +56,8 @@ The English translation is in progress. The cheatsheet and preface are available
 | `README.md` | ✅ ready |
 | `cheatsheet.md` | ✅ ready |
 | `preface.md` | ✅ ready |
+| Reader edition | Not translated yet ([Russian](../ru/README.md)) |
+| Satirical edition | Not translated yet ([Russian](../ru/satire.md)) |
 | `rules.md` | ⏳ not translated yet (see `../ru/rules.md`) |
 | `limits.md` | ⏳ not translated yet |
 | `map.md` | ⏳ not translated yet |
