@@ -3,31 +3,23 @@
 > Книга о том, как сказать один раз — и быть понятым.
 > Say it once. Be understood.
 
-```
-                  ┌──────────────────────────┐
-                  │         ПРАВИЛА          │
-                  │          RULES           │
-                  └─────────────┬────────────┘
-                                │
-       ┌────────────────────────┼────────────────────────┐
-       │                        │                        │
-       ▼                        ▼                        ▼
+Как передавать информацию, ставить задачи и договариваться так, чтобы не тратить время на лишние переспросы и переделки. Книга основана на реальных случаях общения людей; те же принципы применимы к интерфейсам и ИИ-агентам.
 
-   ЧЕЛОВЕК ↔ ЧЕЛОВЕК       ЧЕЛОВЕК ↔ UI         ЧЕЛОВЕК ↔ АГЕНТ
-   HUMAN ↔ HUMAN           HUMAN ↔ UI           HUMAN ↔ AGENT
-```
-
-Правила одни и те же — для людей, интерфейсов и ИИ-агентов. Меняется только цена ошибки.
-The rules are the same — across people, interfaces, and AI agents. Only the cost of breaking them changes.
+A book about communicating clearly enough that others can understand and act, without unnecessary clarification and rework.
 
 ---
 
 ## Выбор языка / Language
 
-- 🇷🇺 **[Русский](ru/README.md)** — основная версия, заполненная и актуальная.
+- 🇷🇺 **[Читать книгу на русском](ru/README.md)** — предисловие, шесть глав, заключение и приложения (черновик читательской редакции).
 - 🇬🇧 **[English](en/README.md)** — translation in progress (starts with the cheatsheet and preface).
 
 ---
+
+## Справочные материалы / Reference materials
+
+- [Все 19 правил](ru/rules.md) — канонический свод с признаками нарушения и исключениями.
+- [Краткая шпаргалка](ru/cheatsheet.md) и [карта правил](ru/map.md).
 
 ## Agent Skill — Say Once
 
