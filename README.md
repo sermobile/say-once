@@ -12,6 +12,7 @@ A book about communicating clearly enough that others can understand and act, wi
 ## Выбор языка / Language
 
 - 🇷🇺 **[Читать книгу на русском](ru/README.md)** — предисловие, шесть глав, заключение и приложения (черновик читательской редакции).
+- **[Сатирическая редакция: Краткая история человеческого непонимания](ru/satire.md)** — те же идеи с юмором, шесть глав и заключение.
 - 🇬🇧 **[English](en/README.md)** — translation in progress (starts with the cheatsheet and preface).
 
 ---
